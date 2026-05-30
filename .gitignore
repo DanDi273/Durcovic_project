@@ -1,0 +1,5 @@
+/vendor/
+/storage/
+/.env
+/.idea/
+.DS_Store
